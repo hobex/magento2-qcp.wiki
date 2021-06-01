@@ -7,13 +7,13 @@ iDEAL is a popular e-commerce payment method in the Netherlands. Consumers can m
 
 3. Select **iDEAL** to open the configuration page:
 
-  [![iDEAL Configuration ](img/thumbs/Wirecard_iDEAL_ed_scal.png)](img/Wirecard_iDEAL_ed.png) <br/>
+  [![iDEAL Configuration ](img/thumbs/QENTA_iDEAL_ed_scal.png)](img/QENTA_iDEAL_ed.png) <br/>
 
 ## Send Additional Information
 If this field is set to **Yes,** additional data will be sent for the purpose of fraud protection. This additional data includes billing/shipping address, shopping basket, and descriptor.
 
 ## Payment Action
-iDEAL transactions allow only payment action **Purchase,** which triggers the transaction type **debit** for payment method iDEAL.  
+iDEAL transactions allow only payment action **Purchase,** which triggers the transaction type **debit** for payment method iDEAL.
 
 Successful transactions (i.e. payments for orders) are captured/invoiced automatically and do not have to be confirmed manually.
 
@@ -37,4 +37,4 @@ For a step-by-step guide to **voiding, capturing** and **refunding** payments, g
 
 ***
 
-Please be aware that stock management is not included in the post-processing operations triggered in the Wirecard extension but only in Magento 2 order management.
+Please be aware that stock management is not included in the post-processing operations triggered in the QENTA extension but only in Magento 2 order management.

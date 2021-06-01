@@ -27,7 +27,7 @@ Install the following PHP libraries/modules:
 * json
 * iconv
 
-We also recommend to add Composer to your PATH, e.g. <br/> `apt-get install -y git`  
+We also recommend to add Composer to your PATH, e.g. <br/> `apt-get install -y git`
 `curl -sS https://getcomposer.org/installer | php -- --install-dir=/usr/local/bin --filename=composer`
 
 ## Browser compatibility
@@ -47,14 +47,14 @@ We also recommend to add Composer to your PATH, e.g. <br/> `apt-get install -y g
 
 <!-- Start exclusion -->
 2. Add the dependency via Composer: <br/>
-   `composer require wirecard/magento2-ee` <br/>
+   `composer require QENTA/magento2-ee` <br/>
 
-   Composer has now added the extension files to the *vendor* folder. The Wirecard Magento 2 Extension is installed, but disabled.
+   Composer has now added the extension files to the *vendor* folder. The QENTA Magento 2 Extension is installed, but disabled.
 <!-- Stop exclusion -->
-3. Enable the extension and update the database schema:  
+3. Enable the extension and update the database schema:
    `php bin/magento setup:upgrade`
 
-4. Run the Magento 2 [compiler:](http://devdocs.magento.com/guides/v2.0/config-guide/cli/config-cli-subcommands-compiler.html)  
+4. Run the Magento 2 [compiler:](http://devdocs.magento.com/guides/v2.0/config-guide/cli/config-cli-subcommands-compiler.html)
    `php bin/magento setup:di:compile`
 
    `php bin/magento cron:install`
@@ -65,11 +65,11 @@ We also recommend to add Composer to your PATH, e.g. <br/> `apt-get install -y g
 
    > _Make sure that cron jobs are running. Depending on your operating system, this can be done with_ `service cron reload` _and_ `service cron start`
 
-5. To verify the successful installation, invoke the command `php bin/magento module:status`  
+5. To verify the successful installation, invoke the command `php bin/magento module:status`
 
-   The command should list *Wirecard_ElasticEngine* among the enabled extensions.
+   The command should list *QENTA_ElasticEngine* among the enabled extensions.
 
-   * You may also view the file `app/etc/config.php` to see which extensions are enabled.<br/> If the Wirecard Magento 2 Extension is enabled, the file contains an entry like <br/> *Wirecard_ElasticEngine => 1*
+   * You may also view the file `app/etc/config.php` to see which extensions are enabled.<br/> If the QENTA Magento 2 Extension is enabled, the file contains an entry like <br/> *QENTA_ElasticEngine => 1*
 
   <!--You may also find a list of all enabled extensions via the admin panel of your shop: **Stores/Configuration/Advanced/Advanced.**-->
 

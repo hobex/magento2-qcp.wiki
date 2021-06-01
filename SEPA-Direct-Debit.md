@@ -9,7 +9,7 @@ With SEPA Direct Debit Core, creditors may collect payments in EUR both domestic
 
 3. Select **SEPA Direct Debit** to open the configuration page:</br>
 
-  [![SEPA Direct Debit Configuration](img/thumbs/Wirecard_SEPA_Direct_Debit_ed_scal.png)](img/Wirecard_SEPA_Direct_Debit_ed.png)
+  [![SEPA Direct Debit Configuration](img/thumbs/QENTA_SEPA_Direct_Debit_ed_scal.png)](img/QENTA_SEPA_Direct_Debit_ed.png)
 
 ## Creditor ID
 SEPA Direct Debit requires a Creditor ID to create a SEPA Direct Debit Mandate and supports configuration fields for creditor name and creditor city to be displayed in the mandate.
@@ -67,4 +67,4 @@ SEPA Direct Debit supports the post-processing operation **Refund** via SEPA Cre
 For a step-by-step guide to **voiding, capturing** and **refunding** payments, go to our [Post-Processing Operations](Post‐Processing-Operations-Workflow) page.
 
 ***
-Please be aware that stock management is not included in the post-processing operations triggered in the Wirecard extension but only in Magento 2 order management.
+Please be aware that stock management is not included in the post-processing operations triggered in the QENTA extension but only in Magento 2 order management.

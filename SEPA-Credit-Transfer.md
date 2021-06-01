@@ -9,7 +9,7 @@ SEPA Credit Transfer needs to be set up correctly in order for you to be able to
 
 3. Select **SEPA Credit Transfer** to open the configuration page:</br>
 
-  [![SEPA Credit Transfer Configuration](img/thumbs/Wirecard_SEPA_Credit_Transfer_ed_scal.png)](img/Wirecard_SEPA_Credit_Transfer_ed.png)
+  [![SEPA Credit Transfer Configuration](img/thumbs/QENTA_SEPA_Credit_Transfer_ed_scal.png)](img/QENTA_SEPA_Credit_Transfer_ed.png)
 
 
 SEPA Credit Transfer is used to carry out a refund for the payment methods [iDEAL](iDEAL), [SEPA Direct Debit](SEPA-Direct-Debit) and [Sofort](Sofort.), i.e. to return funds to the consumer if delivered goods are faulty or do not meet consumers' expectations.
@@ -18,11 +18,11 @@ The following fields are *mandatory:*
 
 * **Merchant Account ID (MAID)**
 * **Secret Key**
-* **Wirecard Server Address (URL)**
+* **QENTA Server Address (URL)**
 * **Username**
 * **Password**
 
-*Note: The optional feature **cross-MAID** (cross-payment-method referencing) has to be ordered and activated by [Wirecard technical support](Contact-Information).*
+*Note: The optional feature **cross-MAID** (cross-payment-method referencing) has to be ordered and activated by [QENTA technical support](Contact-Information).*
 
 # Supported Post-Processing Operations
 
@@ -33,4 +33,4 @@ You also have the option of partial **Refund.** Partial **Refund** is possible u
 For a step-by-step guide to **voiding, capturing** and **refunding** payments, go to our [Post-Processing Operations](Post‐Processing-Operations-Workflow) page.
 
 ***
-Please be aware that stock management is not included in the post-processing operations triggered in the Wirecard extension but only in Magento 2 order management.
+Please be aware that stock management is not included in the post-processing operations triggered in the QENTA extension but only in Magento 2 order management.

@@ -2,14 +2,14 @@ PayPal is a global e-commerce business, processing internet payments and money t
 
 
 # PayPal Configuration
-> For testing PayPal please read through the [testing information](https://github.com/wirecard/magento2-ee/wiki/Testing#testing-paypal-payments). 
+> For testing PayPal please read through the [testing information](https://github.com/QENTA/magento2-ee/wiki/Testing#testing-paypal-payments).
 1. Select **Stores/Configuration.**
 
 2. Go to **Sales** and scroll down to **Payment Methods.**
 
 3. Select **PayPal** to open the configuration page:</br>
 
-  [![PayPal Configuration](img/thumbs/Wirecard_PayPal_ed_scal.png)](img/Wirecard_PayPal_ed.png)
+  [![PayPal Configuration](img/thumbs/QENTA_PayPal_ed_scal.png)](img/QENTA_PayPal_ed.png)
 
 
 ## Payment Action
@@ -40,7 +40,7 @@ If this field is set to **Yes,** additional data will be sent for the purpose of
 
 Depending on your **Payment Action** settings, there are different post-processing operation workflows for PayPal:
 
-## Payment Action **Authorization**  
+## Payment Action **Authorization**
  **1. Void:** Triggers transaction type **void-authorization.** The payment will be canceled/voided.
 
  **2. Capture:** Triggers transaction type **capture-authorization.** The payment will be captured/invoiced.
@@ -49,7 +49,7 @@ Depending on your **Payment Action** settings, there are different post-processi
 
 You also have the option of partial **Capture/Refund.** Partial **Capture/Refund** is possible until the payment has been captured/refunded in full.
 
-## Payment Action **Purchase**  
+## Payment Action **Purchase**
  **1. Refund:** Triggers transaction type **refund-debit.** The payment/invoice will be refunded.
 
 You also have the option of partial **Refund.** Partial **Refund** is possible until the payment has been refunded in full.
@@ -58,4 +58,4 @@ You also have the option of partial **Refund.** Partial **Refund** is possible u
 For a step-by-step guide to **voiding, capturing** and **refunding** payments, go to our [Post-Processing Operations](Post‐Processing-Operations-Workflow) page.
 
 ***
-Please be aware that stock management is not included in the post-processing operations triggered in the Wirecard extension but only in Magento 2 order management.
+Please be aware that stock management is not included in the post-processing operations triggered in the QENTA extension but only in Magento 2 order management.

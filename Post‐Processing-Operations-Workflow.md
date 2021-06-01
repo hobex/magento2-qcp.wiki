@@ -1,4 +1,4 @@
-The Wirecard Magento 2 Extension supports
+The QENTA Magento 2 Extension supports
 
   * payment cancelation (void),
   * full amount capture and refund,
@@ -33,11 +33,11 @@ After successful payment with payment action **Authorization,** orders may be ca
 
 ## Capturing a Payment
 After successful payment with payment action **Authorization,** the payment is not captured/invoiced yet.
-To capture the payment manually, you have to create an invoice for your order:  
+To capture the payment manually, you have to create an invoice for your order:
 
 1. On your Magento 2 admin panel select **Sales/Orders.** A list of all orders is shown:<br/>![PostPro_Step1](img/Post_Processing_1.png) <br/>
 
-2. Click **View** to open the order you want to capture.  
+2. Click **View** to open the order you want to capture.
 
 3. On the **Order & Account Information** page click **Invoice:**<br/>[![Capturing_3](img/thumbs/Capturing_3_ed_scal.png)](img/Capturing_3_ed.png)<br/>
 
@@ -51,7 +51,7 @@ To capture the payment manually, you have to create an invoice for your order:
 
 ## Refunding a Payment
 
-Captured/invoiced payments can be refunded via **Credit Memo.** Credit memo creation should be done in the payment specific invoice, otherwise the credit memo will not be processed via the Wirecard Payment Gateway but offline.
+Captured/invoiced payments can be refunded via **Credit Memo.** Credit memo creation should be done in the payment specific invoice, otherwise the credit memo will not be processed via the QENTA Payment Gateway but offline.
 
 1. On your Magento 2 admin panel select **Sales/Invoices.** A list of all invoices is shown:<br/>![Refunding](img/Refunding_ed.png) <br/>
 
@@ -66,7 +66,7 @@ Captured/invoiced payments can be refunded via **Credit Memo.** Credit memo crea
     *Note: Make sure to always select **Refund.** **Refund Offline** will affect your stock without triggering cash flow.*
 
     **Troubleshooting**
- 
+
     * If you can not see **Refund** make sure that you clicked on **Credit Memo** from within the invoice and not from within the order. Also make sure that you created an invoice before trying to refund it.
 
 6. After successful online refund, the credit memo status should be labeled as **Refunded** on the **Credit Memos** page:<br/>[![Refunding_6](img/thumbs/Refunding_6_ed_scal.png)](img/Refunding_6_ed.png)<br/>

@@ -8,13 +8,13 @@ Alipay Cross-border is one of the most popular wallet systems in China. It makes
 
 3. Select **Alipay Cross-border** to open the configuration page:
 
-  [![Alipay Cross-border Configuration ](img/thumbs/Wirecard_Alipay_ed_scal.png)](img/Wirecard_Alipay_ed.png) <br/>
+  [![Alipay Cross-border Configuration ](img/thumbs/QENTA_Alipay_ed_scal.png)](img/QENTA_Alipay_ed.png) <br/>
 
 ## Send Additional Information
 If this field is set to **Yes,** additional data will be sent for the purpose of fraud protection. This additional data includes billing/shipping address, shopping basket, and descriptor.
 
 ## Payment Action
-Alipay Cross-border payment allows only payment action **Purchase,** which triggers the transaction type **debit** for Alipay Cross-border.  
+Alipay Cross-border payment allows only payment action **Purchase,** which triggers the transaction type **debit** for Alipay Cross-border.
 Successful transactions (i.e. payments for orders) are captured/invoiced automatically and do not have to be confirmed manually.
 
 
@@ -27,7 +27,7 @@ Successful transactions (i.e. payments for orders) are captured/invoiced automat
 2. Click **View** in the **Action** column to display the order details. It shows all available post-processing operations, e.g.:<br/>
   [![Transaction_details](img/thumbs/Order_Account_Information_Status_Processing_ed_scal.png)](img/Order_Account_Information_Status_Processing_ed.png) <br/>
 
-Alipay Cross-border supports the post-processing operation **Refund.**  
+Alipay Cross-border supports the post-processing operation **Refund.**
 
 **Refund** triggers the transaction type **refund-debit.** The payment/invoice will be refunded.
 
@@ -37,4 +37,4 @@ For a step-by-step guide to **voiding, capturing** and **refunding** payments, g
 
 ***
 
-Please be aware that stock management is not included in the post-processing operations triggered in the Wirecard extension but only in Magento 2 order management.
+Please be aware that stock management is not included in the post-processing operations triggered in the QENTA extension but only in Magento 2 order management.

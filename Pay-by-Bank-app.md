@@ -7,10 +7,10 @@ Pay by Bank app is currently *available only in the UK.* You can use Pay by Bank
 2. Go to **Sales** and scroll down to **Payment Methods.**
 3. Select **Pay by Bank app** to open the configuration page:
 
-[![Pay by bank app Configuration](img/thumbs/Wirecard_Pay_by_Bank_app_ed_scal.png)](img/Wirecard_Pay_by_Bank_app_ed.png) <br/>
+[![Pay by bank app Configuration](img/thumbs/QENTA_Pay_by_Bank_app_ed_scal.png)](img/QENTA_Pay_by_Bank_app_ed.png) <br/>
 
 ## Payment Action
-Pay by Bank app transactions allow only payment action **Purchase,** which triggers the transaction type **debit** for payment method Pay by Bank app.  
+Pay by Bank app transactions allow only payment action **Purchase,** which triggers the transaction type **debit** for payment method Pay by Bank app.
 
 Successful transactions (i.e. payments for orders) are captured/invoiced automatically and do not have to be confirmed manually.
 
@@ -39,4 +39,4 @@ For a step-by-step guide to **voiding, capturing** and **refunding** payments, g
 
 ***
 
-Please be aware that stock management is not included in the post-processing operations triggered in the Wirecard extension but only in Magento 2 order management.
+Please be aware that stock management is not included in the post-processing operations triggered in the QENTA extension but only in Magento 2 order management.

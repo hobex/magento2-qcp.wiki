@@ -2,7 +2,7 @@
 
 ## Quick Start
 
-1. [Download the Wirecard Magento 2 Extension](https://github.com/qenta-cee/magento2/releases).
+1. [Download the QENTA Magento 2 Extension](https://github.com/qenta-cee/magento2/releases).
 2. [Install](Installation) it in your shop system.
 2. [Configure](Configuration) your payment methods. Each payment method requires separate configuration.
 
@@ -51,7 +51,7 @@ You can test all listed payment methods for free.
 
 > _For real-life transactions, you may only use those payment methods you have purchased and which have been enabled by QENTA. If you would like to offer additional payment methods within your online shop, please contact our [sales teams](Contact-Information)._
 
-## Supported Languages
+<!-- ## Supported Languages
 
 - Chinese, simplified
 - Chinese, traditional
@@ -60,7 +60,7 @@ You can test all listed payment methods for free.
 - German
 - Indonesian
 - Japanese
-- Korean
+- Korean -->
 
 ## QENTA Payment Page v2 Integration
 

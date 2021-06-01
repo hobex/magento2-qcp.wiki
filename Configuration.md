@@ -11,17 +11,17 @@
 
 ### Minimum Configuration Options
 * **Enable/Disable** payment method.
-* **Merchant Account ID (MAID):**  
-Enter the **MAID** as provided in your Wirecard contract. You receive a unique **MAID** for each payment method.
-* **Secret Key:**  
-Enter the **Secret Key** as provided in your Wirecard contract. You receive a unique **Secret Key** for each payment method.
-* **Title:**  
+* **Merchant Account ID (MAID):**
+Enter the **MAID** as provided in your QENTA contract. You receive a unique **MAID** for each payment method.
+* **Secret Key:**
+Enter the **Secret Key** as provided in your QENTA contract. You receive a unique **Secret Key** for each payment method.
+* **Title:**
 Name of payment method as displayed during checkout.
 * **Sort order:**<br/>
 Determines the order in which the payment methods are displayed to the consumer.
 The higher the number, the further down the payment method will be displayed.
-* **Credentials (Username, Password)** for Wirecard server connection (Wirecard Payment Gateway):  
-  * For [going live](Going-Live), you will receive credentials after having concluded a Wirecard contract.  
+* **Credentials (Username, Password)** for QENTA server connection (QENTA Payment Gateway):
+  * For [going live](Going-Live), you will receive credentials after having concluded a QENTA contract.
   * Click [here](Testing) for test credentials.
 
 
@@ -40,29 +40,29 @@ Depending on the payment method, you can execute either:
 For further payment-method-specific configuration, go to the respective payment method configuration page.
 
  ### Payment Method Logos
- The Wirecard Magento 2 Extension is equipped with default images of payment method logos/icons. You can replace them with your own payment method images:
+ The QENTA Magento 2 Extension is equipped with default images of payment method logos/icons. You can replace them with your own payment method images:
 
- 1. **Requirement:** The Wirecard Magento 2 Extension must be [installed](Installation) on your server.
+ 1. **Requirement:** The QENTA Magento 2 Extension must be [installed](Installation) on your server.
  2. On your server, go to your Magento 2 project root directory.
- 3. Go to the ``vendor``/``wirecard``/``magento2-ee``/``view``/``frontend``/``web``/``images`` subfolder.
+ 3. Go to the ``vendor``/``QENTA``/``magento2-ee``/``view``/``frontend``/``web``/``images`` subfolder.
  4. Replace the logos/icons there with your own.
-    - Use the same names as for the default images.  
-    - Format of images must be ``.png``.  
-    - You can find the default images in the [Wirecard Magento 2 Extension Repository](https://github.com/wirecard/magento2-ee/tree/master/view/frontend/web/images).
+    - Use the same names as for the default images.
+    - Format of images must be ``.png``.
+    - You can find the default images in the [QENTA Magento 2 Extension Repository](https://github.com/QENTA/magento2-ee/tree/master/view/frontend/web/images).
  5. Go back to the root directory and run:
     - `php bin/magento cache:clean`
     - `php bin/magento setup:static-content:deploy -f` (Manual static content deployment is not required in "default" and "developer" modes. In "default" and "developer" modes static contents are being deployed automatically on demand. )
-  
-    
-If you face permission / ownership issues during SSH / SFTP session, please refer to magento official documentation 
+
+
+If you face permission / ownership issues during SSH / SFTP session, please refer to magento official documentation
 [https://devdocs.magento.com/guides/v2.4/config-guide/cli/config-cli.html#config-install-cli-first]
 
-> _A subsequent update of the Wirecard Magento 2 Extension overwrites all customized images with the latest standard version._  
+> _A subsequent update of the QENTA Magento 2 Extension overwrites all customized images with the latest standard version._
 > _After an update you have to change your payment method logos/icons again._
 
 ## Configuring Emails
 ### Order confirmation emails
-The Wirecard Magento 2 Extension creates an order once the consumer clicks on "Place Order" - even if the payment might fail at a later step. This will lead Magento 2 to send an order confirmation email.
+The QENTA Magento 2 Extension creates an order once the consumer clicks on "Place Order" - even if the payment might fail at a later step. This will lead Magento 2 to send an order confirmation email.
 
 If you prefer to not have this email sent, you can disable it by going to `Stores > Settings > Configuration > Sales > Sales Emails` and setting `Enabled` to `No` within the `Order` section.
 
@@ -71,7 +71,7 @@ Further information can be found in the [official Magento Sales Email documentat
 [![order email sending configuration](img/Configuration_Email_Sending_1000.png)](img/Configuration_Email_Sending.png)
 
 ### Invoice Emails
-If you configure the `Payment Action` of a payment method as `purchase` the Wirecard Magento 2 Extension will automatically create an invoice for the given order.
+If you configure the `Payment Action` of a payment method as `purchase` the QENTA Magento 2 Extension will automatically create an invoice for the given order.
 
 By default Magento 2 will send an invoice to the consumer. You can disable it by going to `Stores > Settings > Configuration > Sales > Sales Emails` and setting `Enabled` to `No` within the `Invoice` section.
 

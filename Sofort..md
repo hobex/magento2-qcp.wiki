@@ -1,4 +1,4 @@
-Sofort (also known as Pay Now., Online Bank Transfer., formerly known as SOFORT, SOFORTÜBERWEISUNG) is an online direct payment method provided by Klarna. Sofort uses online banking systems established by banks and acts as an intermediary between an online shop and a consumer's online banking account.  
+Sofort (also known as Pay Now., Online Bank Transfer., formerly known as SOFORT, SOFORTÜBERWEISUNG) is an online direct payment method provided by Klarna. Sofort uses online banking systems established by banks and acts as an intermediary between an online shop and a consumer's online banking account.
 
 ## Sofort. Configuration
 1. Select **Stores/Configuration.**
@@ -7,7 +7,7 @@ Sofort (also known as Pay Now., Online Bank Transfer., formerly known as SOFORT,
 
 3. Select **Sofort.** to open the configuration page:</br>
 
-  [![Sofort Configuration](img/thumbs/Wirecard_Sofort._ed_scal.png)](img/Wirecard_Sofort._ed.png)
+  [![Sofort Configuration](img/thumbs/QENTA_Sofort._ed_scal.png)](img/QENTA_Sofort._ed.png)
 
 ## Payment Action
 Sofort transactions allow only payment action **Purchase,** which triggers the transaction type **debit** for payment method Sofort.
@@ -37,4 +37,4 @@ For a step-by-step guide to **voiding, capturing** and **refunding** payments, g
 
 ***
 
-Please be aware that stock management is not included in the post-processing operations triggered in the Wirecard extension but only in Magento 2 order management.
+Please be aware that stock management is not included in the post-processing operations triggered in the QENTA extension but only in Magento 2 order management.

@@ -5,7 +5,7 @@ With Payment On Invoice, payment is made on receipt of goods or services. An inv
 With Payment In Advance, the consumer places an order and pays after receiving the merchant's payment details (IBAN/BIC, due date). When the transaction is completed the merchant delivers the goods or services. The purchase is balanced with the delivery.
 
 ***
-The decision whether a merchant should wait for the payment, or deliver goods/services immediately, is subject to the merchant's payment method logic. It is not relevant for the Wirecard system; the payment processing logic is identical for both cases.
+The decision whether a merchant should wait for the payment, or deliver goods/services immediately, is subject to the merchant's payment method logic. It is not relevant for the QENTA system; the payment processing logic is identical for both cases.
 ***
 
 # Payment On Invoice / Payment In Advance Configuration
@@ -15,7 +15,7 @@ The decision whether a merchant should wait for the payment, or deliver goods/se
 
 3. Select **Payment On Invoice / Payment In Advance** to open the configuration page:</br>
 
-  [![POI/PIA Configuration](img/thumbs/Wirecard_POI_PIA_ed_scal.png)](img/Wirecard_POI_PIA_ed.png)
+  [![POI/PIA Configuration](img/thumbs/QENTA_POI_PIA_ed_scal.png)](img/QENTA_POI_PIA_ed.png)
 
 ## Send Additional Information
 If this field is set to **Yes,** additional data will be sent for the purpose of fraud protection. This additional data includes billing/shipping address, shopping basket, and descriptor.
@@ -45,4 +45,4 @@ Payment On Invoice / Payment In Advance supports the post-processing operation *
 For a step-by-step guide to **voiding, capturing** and **refunding** payments, go to our [Post-Processing Operations](Post‐Processing-Operations-Workflow) page.
 
 ***
-Please be aware that stock management is not included in the post-processing operations triggered in the Wirecard extension but only in Magento 2 order management.
+Please be aware that stock management is not included in the post-processing operations triggered in the QENTA extension but only in Magento 2 order management.

@@ -15,7 +15,7 @@ If this field is set to **Yes,** additional data will be sent for the purpose of
 
 
 ## Non 3D Secure and 3D Secure Limits
-Depending on the order value, you might consider reducing payment risks and keeping the payment process simple. Therefore, the extension allows configuring non 3D Secure and 3D Secure limits.  
+Depending on the order value, you might consider reducing payment risks and keeping the payment process simple. Therefore, the extension allows configuring non 3D Secure and 3D Secure limits.
 
 The limit settings here need to match the limit settings defined in your acquirer contract. Acquiring contract settings may not be overruled by extension settings.
 
@@ -23,7 +23,7 @@ The following six examples assist you in setting the limits according to the ord
 
 
 ## Payment Action
-Card Payments can be performed using two different payment actions:  
+Card Payments can be performed using two different payment actions:
 
 **1. Authorization:** Payments for orders are not captured/invoiced but only authorized by the consumer, and therefore only reserved. For debit, you have to confirm/capture the amount manually.
 
@@ -36,9 +36,9 @@ Card Payments can be performed using two different payment actions:
 
 
 ## Challenge Indicator
-Use this feature to set your preference whether or not each card transaction should be subject to [**S**trong **C**ustomer **A**uthentication (SCA)](https://doc.wirecard.com/CreditCard_3DS2.html#CreditCard_PSD2_SCA).
+Use this feature to set your preference whether or not each card transaction should be subject to [**S**trong **C**ustomer **A**uthentication (SCA)](https://doc.QENTA.com/CreditCard_3DS2.html#CreditCard_PSD2_SCA).
 
-> _The [**P**ayment **S**ervices **D**irective 2 (PSD 2)](https://doc.wirecard.com/CreditCard_3DS2.html#CreditCard_PSD2) aims to reduce fraud in the European e-commerce sector. It makes SCA mandatory for consumer-initiated online payments._
+> _The [**P**ayment **S**ervices **D**irective 2 (PSD 2)](https://doc.QENTA.com/CreditCard_3DS2.html#CreditCard_PSD2) aims to reduce fraud in the European e-commerce sector. It makes SCA mandatory for consumer-initiated online payments._
 
 Available options:
 
@@ -51,15 +51,15 @@ Available options:
 
 
 ## One-Click Checkout
-The Wirecard Magento 2 Extension supports *recurring payments,* which allow consumers to check out without having to reenter their card details.
+The QENTA Magento 2 Extension supports *recurring payments,* which allow consumers to check out without having to reenter their card details.
 
 1. Select **Stores/Configuration.**
 
 2. Go to **Sales** and scroll down to **Payment Methods.**
 
-3. Select **Wirecard One-Click Checkout** to enable one-click checkout:
+3. Select **QENTA One-Click Checkout** to enable one-click checkout:
 
-  ![Card Payments Configuration ](img/Wirecard_One_Click_Checkout_ed.png) </br>
+  ![Card Payments Configuration ](img/QENTA_One_Click_Checkout_ed.png) </br>
 
 If this feature is **Enabled,** consumers will be asked to save their card details for later use.
 
@@ -151,4 +151,4 @@ For a step-by-step guide to **voiding, capturing** and **refunding** payments, g
 
 ***
 
-Please be aware that stock management is not included in the post-processing operations triggered in the Wirecard extension but only in Magento 2 order management.
+Please be aware that stock management is not included in the post-processing operations triggered in the QENTA extension but only in Magento 2 order management.

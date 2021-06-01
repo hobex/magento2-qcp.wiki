@@ -5,18 +5,18 @@ Guaranteed Invoice lets consumers pay by invoice after receipt of goods and guar
 
 2. Go to **Sales** and scroll down to **Payment Methods.**
 
-3. Select **Guaranteed Invoice by Wirecard** to open the configuration page:
+3. Select **Guaranteed Invoice by QENTA** to open the configuration page:
 
-  [![Guaranteed Invoice Configuration ](img/thumbs/Wirecard_Guaranteed_Invoice_ed_scal.png)](img/Wirecard_Guaranteed_Invoice_ed.png) <br/>
+  [![Guaranteed Invoice Configuration ](img/thumbs/QENTA_Guaranteed_Invoice_ed_scal.png)](img/QENTA_Guaranteed_Invoice_ed.png) <br/>
 
 ## Payment Action
-Guaranteed Invoice by Wirecard transactions allow only payment action **Authorization,** which triggers the transaction type **authorization** for payment method Guaranteed Invoice by Wirecard.
+Guaranteed Invoice by QENTA transactions allow only payment action **Authorization,** which triggers the transaction type **authorization** for payment method Guaranteed Invoice by QENTA.
 
 Once the order is ready, the transaction can be captured, after which the payment will take place and the order can be shipped to the consumer.
 
 ## Payment From Specific Countries
-During checkout, the consumer can choose Guaranteed Invoice by Wirecard only, if their billing country is one of the countries determined in this menu. CTRL-click a country to select/deselect it. By default, **Germany (DE) & Austria (AT)** are set as allowed billing countries, but this can be changed to all available countries in the shop system.  
-Select the countries according to your Wirecard contract.
+During checkout, the consumer can choose Guaranteed Invoice by QENTA only, if their billing country is one of the countries determined in this menu. CTRL-click a country to select/deselect it. By default, **Germany (DE) & Austria (AT)** are set as allowed billing countries, but this can be changed to all available countries in the shop system.
+Select the countries according to your QENTA contract.
 
 ## Send Additional Information
 If this field is set to **Yes,** additional data will be sent for the purpose of fraud protection. This additional data includes billing/shipping address, shopping basket, and descriptor.
@@ -25,12 +25,12 @@ If this field is set to **Yes,** additional data will be sent for the purpose of
 If this field is set to **Yes,** only consumers with identical billing and shipping address can place an order.
 
 ## Minimum Order Total
-During checkout, the consumer can choose Guaranteed Invoice by Wirecard only, if the total order amount is higher than the minimum value set here.   
-Select the minimum amount according to your Wirecard contract.
+During checkout, the consumer can choose Guaranteed Invoice by QENTA only, if the total order amount is higher than the minimum value set here.
+Select the minimum amount according to your QENTA contract.
 
 ## Maximum Order Total
-During checkout, the consumer can choose Guaranteed Invoice by Wirecard only, if the total order amount is lower than the maximum value set here.   
-Select the maximum amount according to your Wirecard contract.
+During checkout, the consumer can choose Guaranteed Invoice by QENTA only, if the total order amount is lower than the maximum value set here.
+Select the maximum amount according to your QENTA contract.
 
 
 # Supported Post-Processing Operations
@@ -55,4 +55,4 @@ For a step-by-step guide to **voiding, capturing** and **refunding** payments, g
 
 ***
 
-Please be aware that stock management is not included in the post-processing operations triggered in the Wirecard extension but only in Magento 2 order management.
+Please be aware that stock management is not included in the post-processing operations triggered in the QENTA extension but only in Magento 2 order management.
