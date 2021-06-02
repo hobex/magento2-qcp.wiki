@@ -4,6 +4,8 @@
 <img src="img/qenta-logo.svg" width="200" alt="QENTA" link="https://qenta-cee.at">
 </a>
 
+
+
 * [Home](Home)
 * [Installation](Installation)
 * [Configuration](Configuration)
