@@ -1,4 +1,4 @@
-English | [Français](Accueil)
+
 
 <a href="https://qenta-cee.at" target="_blank">
 <img src="img/qenta-logo.svg" width="200" alt="QENTA" link="https://qenta-cee.at">
