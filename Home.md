@@ -11,12 +11,6 @@
 What are QENTA Shop Extensions?   Learn more on our [General Information](QENTA-Shop-Extensions-General-Information) page.
 All QENTA Shop Extensions are free of charge; please be sure to agree to the [QENTA Terms of Use](Terms-of-Use) and [Legal Notice](Legal-Notice).
 
-<!--Start exclusion-->
-
-[![Youtube link](img/youtubelink_button_1.png)](http://www.youtube.com/watch?v=jO_86Hj0I60 "Shop Extensions Teaser")
-
-<!--Stop exclusion-->
-
 ## Free Trial
 
 Test the QENTA Magento 2 Extension now - *no costs, no charges, no contract, no commitment.*
