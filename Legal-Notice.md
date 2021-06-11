@@ -1,3 +1,0 @@
-QENTA will only be made liable for specifications and functions as described within this documentation.
-No warranty whatsoever can be granted on any alterations and/or new implementations, as well as
-resulting diverging usage not supported or described within this documentation.
